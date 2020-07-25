@@ -2,7 +2,7 @@ The concept developed so far is a multiplayer Role Playing Game (RPG).
 
 The graphics are 2-D, with a map players can move around on.
 
-Players can improve their characters by improving skills, levelling up and increasing stats.
+Players can improve their characters by improving skills, leveling up and increasing stats.
 
 If players die they can respawn.
 
