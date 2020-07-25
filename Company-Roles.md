@@ -1,0 +1,1 @@
+Early suggestion of company roles is that Michael and Daniel will focus on programming, Jade on pixel art and Bethany on organization.
