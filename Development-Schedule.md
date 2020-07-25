@@ -1,0 +1,1 @@
+Weekly meetings are scheduled, with reports of progress and discussion about the development of the game and game engine, and their features.
