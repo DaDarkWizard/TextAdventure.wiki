@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [Home]
+## [[Home]]
 ## Introduction
 ## Game Concepts
 ## Assets
