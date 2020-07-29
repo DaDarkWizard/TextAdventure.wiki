@@ -55,7 +55,7 @@ NPCs exist that can chat with players, craft items, give quests, and buy or sell
 ### Quests:
 Quests have been discussed but none have been developed as of yet.
 
-### Skills:
+### [[Skills]]:
 There are numerous skills that players have, some by player brain, some by body part.  Skills have a level and experience ranking.  Level ranges from 0 (unskilled) to 100 (maximum skill).  Skills are trained through use.  There are super and subskills, such as “Harvest” and “Harvest Corn.”  Superskills only gain a percentage of experience through use of a subskill.  Skills are all initially locked; skills that can be used need to be unlocked in some way, such as being an ability of body part (e.g. slash with claw), item (e.g. pick-axe unlocks mine ore), or something else.  These skills, include speaking and understanding various race languages, writing and wielding objects, hearing and tracking, harvesting and mining and searching.
 
 ### Statuses:
