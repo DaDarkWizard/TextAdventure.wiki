@@ -37,7 +37,7 @@ There will be a history of various events in the server, and players will have m
 ### Inventory:
 A player has an inventory.  The current suggestion is that inventory is saved as a list with weight being a limiting factor, and that the same items can be saved as a group.
 
-### Items:
+### [[Items]]:
 There will be many items in the world.  Items have name, weight and descriptions/lore.  Various subclasses of items have been imagined.  Food, having hunger and thirst fields.  Equipment containing stat changes, effects/curses, durability and charges, material, legendary items uniquely created, consumable items with Numberofuses, effects, and status fields, potions as a subclass of consumable items, interactables, and holders containing a Maxweight field.  Items can be placed in a player’s inventory.
 
 ### Loading/Saving:
