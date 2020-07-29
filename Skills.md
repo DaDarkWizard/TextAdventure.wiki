@@ -1,5 +1,3 @@
-Skills
-
 Each action the player can take will be a skill
 Examples:
 Slash
@@ -23,7 +21,7 @@ Standing back up - corn is harvested
 
 Skills might be an abstract class
 
-____________________________
+----------------------------
 Skill
 ----------------------------
 +name: String
@@ -31,7 +29,7 @@ Skill
 +activateSkill() : void
 +getLevel() : int
 +getXp() : int
-____________________________
+----------------------------
 
 Activate skill will play the first animation. This may include moving toward the target.
 Once the first animation is done playing, it'll play the second and perform logic to calculate
