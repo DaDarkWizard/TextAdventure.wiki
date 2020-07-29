@@ -21,15 +21,15 @@ Standing back up - corn is harvested
 
 Skills might be an abstract class
 
-----------------------------
-Skill
-----------------------------
-+name: String
-----------------------------
-+activateSkill() : void
-+getLevel() : int
-+getXp() : int
-----------------------------
+Skill:
+
+    +name: String
+
+    +activateSkill() : void
+
+    +getLevel() : int
+
+    +getXp() : int
 
 Activate skill will play the first animation. This may include moving toward the target.
 Once the first animation is done playing, it'll play the second and perform logic to calculate
